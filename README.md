@@ -137,12 +137,36 @@ npm run dev  # from each folder (admin, client, server)
 - **Cloud Hosting**: Firebase, Koyeb, Render
 - **Deployment**: GitHub Actions, CI/CD, Vercel/Netlify (optional)
 
-## 📄 License
 
-This project is licensed under the [MIT License](./LICENSE).
 
-## 🙋 Author
+## 🛡️ Security Measures
 
-**Adarsh Verma**
-🔗 GitHub: [AdarshTheki](https://github.com/AdarshTheki)
-📧 Email: _\[[adarshverma549@gmail.com](mailto:adarshverma549@gmail.com)]_
+### ✅ Backend (Node.js + Express)
+
+- JWT-based authentication with refresh token rotation
+- OAuth login via Google and GitHub using Passport.js
+- HTTP headers secured with `helmet`
+- Rate-limiting and DDoS protection
+- Input validation with `express-validator`
+- Passwords hashed with `bcrypt`
+
+### ✅ Database (MongoDB)
+
+- Mongoose schema validation
+- Prevents NoSQL injection
+- Environment-based database credentials
+- User data isolation
+
+### ✅ Frontend (React + Vite)
+
+- No use of `dangerouslySetInnerHTML`
+- Sensitive tokens handled via HttpOnly cookies
+- Protected routes via role-based access
+
+---
+
+## 🔍 Regular Maintenance
+
+- Monthly dependency audit via `npm audit` and `snyk`
+- Linting and CI/CD checks for safe code delivery
+- GitHub Dependabot enabled for patch alerts
